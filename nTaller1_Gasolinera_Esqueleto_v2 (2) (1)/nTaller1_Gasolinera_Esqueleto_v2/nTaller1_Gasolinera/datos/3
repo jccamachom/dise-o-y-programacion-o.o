@@ -1,0 +1,13 @@
+tipo:diesel:5000:2000.0
+tipo:5:5:5.0
+tipo:corriente:6000:80.0
+tipo:gas:22:1500.0
+surtidor:felipe:diesel:0.0:5:0.0:corriente:0.0:gas:0.0
+surtidor:alejandro:diesel:0.0:5:0.0:corriente:0.0:gas:0.0
+surtidor:juan andres:diesel:0.0:5:0.0:corriente:0.0:gas:0.0
+surtidor:felipe:diesel:0.0:5:0.0:corriente:0.0:gas:0.0
+empleado:susana:0
+empleado:felipe:0
+empleado:alejandro:0
+empleado:samuel:0
+empleado:juan andres:0
